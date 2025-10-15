@@ -1,0 +1,10 @@
+.nav{position:sticky;top:0;z-index:10;backdrop-filter:saturate(1.4) blur(6px);background:rgba(255,245,250,.65);border-bottom:1px solid rgba(255,134,179,.25)}
+.nav-inner{max-width:1200px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;gap:16px}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;color:#4b3832;letter-spacing:.3px}
+.logo .dot{width:10px;height:10px;border-radius:50%;background:conic-gradient(var(--accent),var(--accent-2));filter:saturate(1.2)}
+.nav-actions{margin-left:auto;display:flex;align-items:center;gap:10px}
+.search{flex:1;display:flex;align-items:center;gap:8px;max-width:520px;background:#fff;border:1px solid #f0cfe0;border-radius:14px;padding:6px 10px}
+.search input{border:0;outline:none;width:100%;font-size:.95rem;background:transparent}
+.icon-btn{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;background:var(--accent);color:#fff;border:0;cursor:pointer;box-shadow:var(--shadow)}
+.cart-badge{position:relative}
+.cart-badge sup{position:absolute;top:-6px;right:-6px;background:var(--accent-2);color:#fff;border-radius:999px;font-size:.7rem;padding:2px 6px;box-shadow:var(--shadow)}

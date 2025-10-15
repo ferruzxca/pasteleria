@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Carrito | Pastelería Dulce</title>
+  <link rel="stylesheet" href="/src/styles/variables.css" />
+  <link rel="stylesheet" href="/src/styles/base.css" />
+  <link rel="stylesheet" href="/src/styles/pages/cart.css" />
+</head>
+<body>
+<header id="header">
+  <link rel="stylesheet" href="/src/styles/components/navbar.css" />
+  <nav class="nav">
+    <div class="nav-inner">
+      <div class="logo">
+        <span class="dot"></span>
+        <span>Pastelería <span style="color:var(--accent)">Dulce</span></span>
+      </div>
+      <div class="search" role="search">
+        <input id="search" type="search" placeholder="Buscar postres, cupcakes, macarons..." aria-label="Buscar productos"/>
+      </div>
+      <div class="nav-actions">
+        <a href="/cart.html" class="icon-btn cart-badge" aria-label="Ir al carrito">
+          🧁 <sup id="cart-count">0</sup>
+        </a>
+      </div>
+    </div>
+  </nav>
+</header>
+<main>
+<section class="cart-wrap">
+  <div class="card" style="padding:16px">
+    <h2 style="margin:6px 0 12px">Tu selección</h2>
+    <div id="cart-empty" class="empty" style="display:none">Tu carrito está vacío 🍰</div>
+    <div id="cart-table-wrap">
+      <table class="table" aria-label="Carrito">
+        <thead>
+          <tr>
+            <th>Producto</th><th>Precio</th><th>Cantidad</th><th>Subtotal</th><th></th>
+          </tr>
+        </thead>
+        <tbody id="cart-body"></tbody>
+      </table>
+    </div>
+  </div>
+  <aside class="cart-summary card">
+    <h3 style="margin-top:0">Resumen</h3>
+    <div class="row"><span>Subtotal</span><span id="sum-subtotal">$0</span></div>
+    <div class="row"><span>Envío</span><span id="sum-shipping">$0</span></div>
+    <div class="row"><span>Impuestos</span><span id="sum-taxes">$0</span></div>
+    <div class="hr"></div>
+    <div class="row total"><span>Total</span><span id="sum-total">$0</span></div>
+    <div class="actions">
+      <button id="btn-clear" class="btn-ghost">Vaciar</button>
+      <button id="btn-checkout" class="btn">Checkout 💳</button>
+    </div>
+  </aside>
+</section>
+
+</main>
+<script type="module" src="/src/components/navbar.ts"></script>
+<script type="module" src="/src/pages/cart.ts"></script>
+</body>
+</html>

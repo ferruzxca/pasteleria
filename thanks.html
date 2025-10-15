@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Factura | Pastelería Kim</title>
+  <link rel="stylesheet" href="/src/styles/variables.css" />
+  <link rel="stylesheet" href="/src/styles/base.css" />
+  <link rel="stylesheet" href="/src/styles/pages/thanks.css" />
+</head>
+<body>
+<header id="header">
+  <link rel="stylesheet" href="/src/styles/components/navbar.css" />
+  <nav class="nav">
+    <div class="nav-inner">
+      <div class="logo">
+        <span class="dot"></span>
+        <span>Pastelería <span style="color:var(--accent)">Kim</span></span>
+      </div>
+      <div class="search" role="search">
+        <input id="search" type="search" placeholder="Buscar postres, cupcakes, macarons..." aria-label="Buscar productos"/>
+      </div>
+      <div class="nav-actions">
+        <a href="/cart.html" class="icon-btn cart-badge" aria-label="Ir al carrito">
+          🧁 <sup id="cart-count">0</sup>
+        </a>
+      </div>
+    </div>
+  </nav>
+</header>
+<main>
+<section class="invoice" id="invoice">
+  <div class="head">
+    <h2>Factura de compra</h2>
+    <div class="badge">Pastelería Kim</div>
+  </div>
+  <div id="invoice-content"></div>
+  <div class="print" style="margin-top:10px"><button class="btn" onclick="window.print()">Imprimir 🖨️</button></div>
+</section>
+
+</main>
+<script type="module" src="/src/components/navbar.ts"></script>
+<script type="module" src="/src/pages/thanks.ts"></script>
+</body>
+</html>

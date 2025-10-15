@@ -1,0 +1,17 @@
+.stepper{display:flex;gap:8px;margin-bottom:16px;flex-wrap:wrap}
+.step{padding:8px 12px;border-radius:999px;background:#fff;border:1px solid #f0cfe0;color:var(--text-700);font-weight:600}
+.step.active{background:var(--accent);color:#fff;border:0}
+.panel.card{padding:18px}
+.form-grid{display:grid;gap:12px}
+.form-grid.cols-2{grid-template-columns:repeat(2,1fr)}
+.form-grid.cols-3{grid-template-columns:repeat(3,1fr)}
+@media(max-width:900px){.form-grid.cols-2,.form-grid.cols-3{grid-template-columns:1fr}}
+fieldset{border:1px dashed #f0cfe0;border-radius:14px;padding:12px;background:#fff}
+legend{padding:0 6px;color:var(--text-700)}
+.step-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:6px}
+.ticket-wrap{display:flex;justify-content:center}
+.ticket{width:min(720px,100%);background:#fff;border-radius:20px;border:1px solid rgba(0,0,0,.05);box-shadow:var(--shadow);padding:18px;display:grid;gap:10px}
+.ticket h3{margin:0;color:#4b3832}
+.ticket .row{display:flex;align-items:center;justify-content:space-between}
+.ticket .row.total{font-size:1.25rem;font-weight:800;color:#4b3832}
+.barcode{height:36px;background:repeating-linear-gradient(90deg,#000 0 2px,transparent 2px 4px);opacity:.2;border-radius:8px}

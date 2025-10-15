@@ -1,0 +1,7 @@
+.invoice{width:min(760px,100%);margin:12px auto;background:#fff;border-radius:22px;border:1px solid rgba(0,0,0,.05);box-shadow:var(--shadow);padding:22px}
+.invoice .head{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}
+.invoice h2{margin:0;color:#4b3832}
+.invoice .meta,.invoice .totals{display:grid;gap:6px}
+.invoice .grid{grid-template-columns:1fr 1fr}
+.print{display:flex;justify-content:flex-end}
+@media print{.nav,.print{display:none!important}body{background:#fff}.invoice{box-shadow:none;border:0}}

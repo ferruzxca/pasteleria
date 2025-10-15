@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Catálogo | Pastelería Kim</title>
+  <link rel="stylesheet" href="/src/styles/variables.css" />
+  <link rel="stylesheet" href="/src/styles/base.css" />
+  <link rel="stylesheet" href="/src/styles/pages/products.css" />
+</head>
+<body>
+<header id="header">
+  <link rel="stylesheet" href="/src/styles/components/navbar.css" />
+  <nav class="nav">
+    <div class="nav-inner">
+      <div class="logo">
+        <span class="dot"></span>
+        <span>Pastelería <span style="color:var(--accent)">Kim</span></span>
+      </div>
+      <div class="search" role="search">
+        <input id="search" type="search" placeholder="Buscar postres, cupcakes, macarons..." aria-label="Buscar productos"/>
+      </div>
+      <div class="nav-actions">
+        <a href="/cart.html" class="icon-btn cart-badge" aria-label="Ir al carrito">
+          🧁 <sup id="cart-count">0</sup>
+        </a>
+      </div>
+    </div>
+  </nav>
+</header>
+<main>
+<section class="products-hero">
+  <div class="bubble">
+    <div>
+      <div class="hero-title">Catálogo de postres</div>
+      <div class="hero-sub">Elige tus favoritos en tonos pastel</div>
+    </div>
+    <div class="badge">Hecho con ❤ y TypeScript</div>
+  </div>
+  <div class="filters card" aria-label="Filtros">
+    <div class="row">
+      <div>
+        <label for="filter-category">Categoría</label>
+        <select id="filter-category" aria-label="Categoría">
+          <option value="all">Todas</option>
+          <option value="pastel">Pasteles</option>
+          <option value="cupcake">Cupcakes</option>
+          <option value="macaron">Macarons</option>
+          <option value="gelatinas">Gelatinas</option>
+        </select>
+      </div>
+      <div>
+        <label for="filter-stock">Disponibilidad</label>
+        <select id="filter-stock" aria-label="Disponibilidad">
+          <option value="all">Todo</option>
+          <option value="inStock">En existencia</option>
+        </select>
+      </div>
+      <div>
+        <label for="sort-price">Ordenar</label>
+        <select id="sort-price" aria-label="Ordenar por precio">
+          <option value="none">Sin ordenar</option>
+          <option value="asc">Precio ↑</option>
+          <option value="desc">Precio ↓</option>
+        </select>
+      </div>
+      <div class="center"><a href="/cart.html" class="btn">Ver carrito 🛒</a></div>
+    </div>
+  </div>
+</section>
+<section id="products-list" class="products-grid"></section>
+
+</main>
+<script type="module" src="/src/components/navbar.ts"></script>
+<script type="module" src="/src/pages/products.ts"></script>
+</body>
+</html>

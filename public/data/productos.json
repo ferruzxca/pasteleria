@@ -1,0 +1,217 @@
+[
+  {
+    "id": "p001",
+    "name": "Cupcake",
+    "price": 899,
+    "stock": 12,
+    "category": "cupcakes",
+    "rating": 4.9,
+    "img": "cupcake.jpg",
+    "shipFrom": "CDMX"
+  },
+
+  {
+    "id": "p002",
+    "name": "Cakepops",
+    "price": 400,
+    "stock": 15,
+    "category": "cupcakes",
+    "rating": 4.8,
+    "img": "cakepops.jpg",
+    "shipFrom": "CDMX"
+  },
+
+  {
+    "id": "p003",
+    "name": "Galletas decoradas",
+    "price": 200,
+    "stock": 18,
+    "category": "galletas",
+    "rating": 4.7,
+    "img": "galletas.jpg",
+    "shipFrom": "CDMX"
+  },
+  {
+    "id": "p004",
+    "name": "Brownies",
+    "price": 120,
+    "stock": 20,
+    "category": "brownies",
+    "rating": 4.7,
+    "img": "brownies.jpg",
+    "shipFrom": "CDMX"
+  },
+
+  {
+    "id": "p005",
+    "name": "Pay de limon",
+    "price": 240,
+    "stock": 10,
+    "category": "pays",
+    "rating": 4.8,
+    "img": "pay_limon.jpg",
+    "shipFrom": "CDMX"
+  },
+  
+  {
+    "id": "p006",
+    "name": "Cheesecake",
+    "price": 170,
+    "stock": 14,
+    "category": "cheesecakes",
+    "rating": 4.7,
+    "img": "cheesecake.jpg",
+    "shipFrom": "CDMX"
+  },
+  {
+    "id": "p007",
+    "name": "Bizcochos",
+    "price": 280,
+    "stock": 16,
+    "category": "bizcochos",
+    "rating": 4.6,
+    "img": "bizcocho.jpg",
+    "shipFrom": "CDMX"
+  },
+  {
+    "id": "p008",
+    "name": "Pedidos Especiales",
+    "price": 350,
+    "stock": 22,
+    "category": "pasteles",
+    "rating": 4.6,
+    "img": "pedi_especiales.jpg",
+    "shipFrom": "CDMX"
+  },
+  {
+    "id": "p009",
+    "name": "Tiramisu",
+    "price": 9999,
+    "stock": 25,
+    "category": "pastel",
+    "rating": 4.5,
+    "img": "tiramisu_vaso.jpg",
+    "shipFrom": "CDMX"
+  },
+
+  {
+    "id": "p010",
+    "name": "Roles de Canela",
+    "price": 150,
+    "stock": 9,
+    "category": "roles",
+    "rating": 4.9,
+    "img": "roles.jpg",
+    "shipFrom": "CDMX"
+  },
+  {
+    "id": "p011",
+    "name": "Esclaris",
+    "price": 210,
+    "stock": 11,
+    "category": "pastel",
+    "rating": 4.8,
+    "img": "esclair.jpg",
+    "shipFrom": "CDMX"
+  },
+  {
+    "id": "p012",
+    "name": "Pastel TresLeches",
+    "price": 300,
+    "stock": 13,
+    "category": "pasteles",
+    "rating": 4.7,
+    "img": "tres_leches.jpg",
+    "shipFrom": "CDMX"
+  },
+  {
+    "id": "p013",
+    "name": "Mini tartas",
+    "price": 300,
+    "stock": 13,
+    "category": "tartas",
+    "rating": 4.7,
+    "img": "tartas_mini.jpeg",
+    "shipFrom": "CDMX"
+  },
+  {
+    "id": "p014",
+    "name": "Cakepops",
+    "price": 300,
+    "stock": 13,
+    "category": "cake",
+    "rating": 4.7,
+    "img": "cakepops.jpg",
+    "shipFrom": "CDMX"
+  },
+    {
+    "id": "p015",
+    "name": "Macarrones",
+    "price": 300,
+    "stock": 13,
+    "category": "reposteria",
+    "rating": 4.7,
+    "img": "macar.jpg",
+    "shipFrom": "CDMX"
+  },
+    {
+    "id": "p016",
+    "name": "Muffin",
+    "price": 150,
+    "stock": 13,
+    "category": "cake",
+    "rating": 4.7,
+    "img": "muffin.jpeg",
+    "shipFrom": "CDMX"
+  },
+    {
+    "id": "p017",
+    "name": "Donas decoradas",
+    "price": 180,
+    "stock": 13,
+    "category": "donas",
+    "rating": 4.7,
+    "img": "donas_decora.jpg",
+    "shipFrom": "CDMX"
+  },
+ {
+    "id": "p018",
+    "name": "Empanada dulce",
+    "price": 180,
+    "stock": 13,
+    "category": "donas",
+    "rating": 4.7,
+    "img": "empanada_dulce.jpg",
+    "shipFrom": "CDMX"
+  },
+   {
+    "id": "p019",
+    "name": "Empanada Salada",
+    "price": 160,
+    "stock": 13,
+    "category": "donas",
+    "rating": 4.7,
+    "img": "empanada_salada.jpg",
+    "shipFrom": "CDMX"
+  },
+    {
+    "id": "p020",
+    "name": "Donas chocolate",
+    "price": 180,
+    "stock": 13,
+    "category": "donas",
+    "rating": 4.7,
+    "img": "donasc.jpeg",
+    "shipFrom": "CDMX"
+  },
+      {
+    "id": "p021",
+    "name": "Gelatina Artistica",
+    "price": 200,
+    "stock": 13,
+    "category": "gelatinas",
+    "rating": 4.7,
+    "img": "donasc.jpeg",
+    "shipFrom": "CDMX"
+  }
+]

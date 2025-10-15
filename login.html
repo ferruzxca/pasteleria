@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ingresar | Pastelería Kim</title>
+  <link rel="stylesheet" href="/src/styles/variables.css" />
+  <link rel="stylesheet" href="/src/styles/base.css" />
+  
+</head>
+<body>
+<header id="header">
+  <link rel="stylesheet" href="/src/styles/components/navbar.css" />
+  <nav class="nav">
+    <div class="nav-inner">
+      <div class="logo">
+        <span class="dot"></span>
+        <span>Pastelería <span style="color:var(--accent)">Kim</span></span>
+      </div>
+      <div class="search" role="search">
+        <input id="search" type="search" placeholder="Buscar postres, cupcakes, macarons..." aria-label="Buscar productos"/>
+      </div>
+      <div class="nav-actions">
+        <a href="/cart.html" class="icon-btn cart-badge" aria-label="Ir al carrito">
+          🧁 <sup id="cart-count">0</sup>
+        </a>
+      </div>
+    </div>
+  </nav>
+</header>
+<main>
+<section class="card" style="max-width:680px;margin:0 auto;padding:22px">
+  <h2 style="margin:0 0 10px">Inicia sesión</h2>
+  <p class="hero-sub">Para completar tu compra necesitamos tus datos</p>
+  <form id="login-form" class="grid cols-2" novalidate>
+    <div><label for="email">Correo</label><input id="email" type="email" class="input" required placeholder="tu@correo.com"/></div>
+    <div><label for="pass">Contraseña</label><input id="pass" type="password" class="input" required placeholder="••••••••"/></div>
+    <div style="grid-column:1/-1;display:flex;justify-content:flex-end;gap:10px">
+      <a href="/products.html" class="btn-ghost">Cancelar</a>
+      <button type="submit" class="btn">Continuar</button>
+    </div>
+  </form>
+  <div id="login-error" style="color:#e53935;margin-top:6px"></div>
+</section>
+
+</main>
+<script type="module" src="/src/components/navbar.ts"></script>
+<script type="module" src="/src/pages/login.ts"></script>
+</body>
+</html>

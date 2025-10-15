@@ -1,0 +1,10 @@
+:root{
+  --font-sans:'Poppins',system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,'Helvetica Neue',Arial,'Noto Sans','Apple Color Emoji','Segoe UI Emoji','Segoe UI Symbol',sans-serif;
+  --pink-50:#fff5f8; --pink-100:#ffe6ee; --pink-200:#ffcfe0; --pink-400:#ff9ec2; --pink-500:#ff86b3;
+  --lilac-50:#f8f4ff; --lilac-100:#efe7ff; --lilac-300:#d0bcff; --lilac-500:#a37dff;
+  --mint-200:#ccffee;
+  --text-900:#3a2c2c; --text-700:#5c4a4a; --text-500:#7a6363;
+  --bg:#fff8fb; --surface:#ffffff; --card:#fff1f7; --accent:var(--pink-500); --accent-2:var(--lilac-500);
+  --ok:#4caf50; --warn:#ff9800; --err:#e53935;
+  --shadow: 0 10px 30px rgba(255, 134, 179, .25);
+}

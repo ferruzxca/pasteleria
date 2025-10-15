@@ -1,0 +1,7 @@
+.cart-wrap{display:grid;grid-template-columns:1.4fr .8fr;gap:18px}
+@media(max-width:1000px){.cart-wrap{grid-template-columns:1fr}}
+.cart-summary.card{padding:16px;position:sticky;top:90px}
+.cart-summary .row{display:flex;align-items:center;justify-content:space-between;margin:8px 0}
+.cart-summary .total{font-size:1.25rem;font-weight:800;color:#4b3832}
+.actions{display:flex;gap:10px;margin-top:12px}
+.empty{text-align:center;padding:48px 16px;color:var(--text-500)}
