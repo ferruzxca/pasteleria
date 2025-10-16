@@ -58,7 +58,7 @@
     "name": "Cheesecake",
     "price": 170,
     "stock": 14,
-    "category": "cheesecakes",
+    "category": "pays",
     "rating": 4.7,
     "img": "cheesecake.jpg",
     "shipFrom": "CDMX"
@@ -68,7 +68,7 @@
     "name": "Bizcochos",
     "price": 280,
     "stock": 16,
-    "category": "bizcochos",
+    "category": "pays",
     "rating": 4.6,
     "img": "bizcocho.jpg",
     "shipFrom": "CDMX"
@@ -88,7 +88,7 @@
     "name": "Tiramisu",
     "price": 9999,
     "stock": 25,
-    "category": "pastel",
+    "category": "pasteles",
     "rating": 4.5,
     "img": "tiramisu_vaso.jpg",
     "shipFrom": "CDMX"
@@ -109,9 +109,9 @@
     "name": "Esclaris",
     "price": 210,
     "stock": 11,
-    "category": "pastel",
+    "category": "pasteles",
     "rating": 4.8,
-    "img": "esclair.jpg",
+    "img": "eclair.jpg",
     "shipFrom": "CDMX"
   },
   {
@@ -131,7 +131,7 @@
     "stock": 13,
     "category": "tartas",
     "rating": 4.7,
-    "img": "tartas_mini.jpeg",
+    "img": "tartas_mini.jpg",
     "shipFrom": "CDMX"
   },
   {
@@ -149,7 +149,7 @@
     "name": "Macarrones",
     "price": 300,
     "stock": 13,
-    "category": "reposteria",
+    "category": "pasteles",
     "rating": 4.7,
     "img": "macar.jpg",
     "shipFrom": "CDMX"
@@ -159,9 +159,9 @@
     "name": "Muffin",
     "price": 150,
     "stock": 13,
-    "category": "cake",
+    "category": "pays",
     "rating": 4.7,
-    "img": "muffin.jpeg",
+    "img": "muffin.jpg",
     "shipFrom": "CDMX"
   },
     {
@@ -211,7 +211,7 @@
     "stock": 13,
     "category": "gelatinas",
     "rating": 4.7,
-    "img": "donasc.jpeg",
+    "img": "donas_decora.jpg",
     "shipFrom": "CDMX"
   }
 ]
